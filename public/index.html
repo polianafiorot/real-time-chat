@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Real Time Chat</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- Cabeçalho do chat -->
+        <header class="chat-header">
+            <h1>Real Time Chat</h1>
+            <p id="status" role="status">Desconectado</p>
+        </header>
+
+        <!-- Identificação do usuário -->
+        <div class="user-container">
+            <label for="username">Seu nome:</label>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Digite seu nome"
+                maxlength="50"
+                required
+                form="chat-form"
+            >
+        </div>
+
+        <!-- Área de mensagens -->
+        <div id="messages" class="messages" role="log">
+        </div>
+
+        <!-- Formulário de envio -->
+        <form id="chat-form">
+
+            <label for="message">Mensagem:</label>
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Digite sua mensagem..."
+                maxlength="2000"
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="send-button">
+                Enviar
+            </button>
+
+        </form>
+
+        <!-- Rodapé -->
+        <footer class="chat-footer">
+            <p>Desenvolvido com Node.js e WebSocket</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
